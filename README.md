@@ -1,5 +1,5 @@
 <h1 align="left">Hello there, I am Stephane Njoki Ngugi 👋</h1>
-<h3 align="left">Data Scientist & Researcher | Big Data Analytics, ML & AI Agentic Workflows</h3>
+<h3 align="left">Data Analyst & Researcher | Data Science, ML & AI Agentic Workflows</h3>
 
 <p align="left">
   Turning large, messy, multi-source datasets into insights and decisions for stakeholders.
@@ -16,12 +16,12 @@
 
 ### 👋 About
 
-Hello there, my name is Stephane Ngugi and I am currently working as a data analyst and researcher with 5+ years across civic-tech, start-ups, and non-profit data teams, working mostly in Python, R, and SQL. I also work as a data analyst. My work lives where large-scale dataset specifically benchmarking, big-data analytics, and dahsboards; I also spend a lot of my time on data mining and extraction, from web scraping to pulling text and tables out of documents and APIs.
+Hello there, my name is Stephane Ngugi and I am currently working as a data analyst and researcher with 5+ years across civic-tech, start-ups, and non-profit data teams, working mostly in Python, R, and SQL. I have also worked as a data scientist in one of my former roles. My work lives where large-scale dataset specifically benchmarking, big-data analytics, and building dashboards; I spend a lot of my time on data mining and extraction, data cleaning, data visualizations, web scraping, API integrations and Data pipelines.
 
-- 🔭 **Currently building:** agentic data workflows and large-scale extraction pipelines, with LLM embeddings, retrieval (RAG), and evaluation, working toward AI analytics engineering.
-- 🤖 **Side projects:** *washamba bots*, my team's agentic system, and *gusa*.
+- 🔭 **Currently building:** agentic data workflows and large-scale big data pipelines, and I am working toward AI analytics engineering.
+- 🤖 **Side projects:** *washamba bots*, my team's agentic system.
 - 📚 **Learning:** AI safety and governance through the BlueDot Impact community and a monthly AI Governance Club meetings.
-- 🏆 **In public:** Kaggle competitions and the Claude Community Kenya developer community.
+- 🏆 **In public:** Kaggle competitions and I help host Hackathons and conversations in Kenya's Claude developer community.
 
 ---
 
