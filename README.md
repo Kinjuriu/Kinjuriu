@@ -1,9 +1,13 @@
 <h1 align="left">Hello there, I am Stephane Ngugi 👋</h1>
-<h3 align="left">Data Analyst & Researcher</h3>
+<h3 align="left">Senior Data Analyst & Researcher</h3>
 
 <p align="left">
 I turn raw, messy datasets into visualizations, dashboards, and insights that help organizations make informed decisions.
 </p>
+
+I have 5+ years of data analytics experience across nonprofits, startups, and research teams, working with both technical and non-technical stakeholders. I also work on the analytics engineering side, building data pipelines from relational databases, CRMs, and APIs, and applying data governance practices. I love taking part in Kaggle competitions and Hackathons as well.
+
+I use AI coding tools like Claude and Cursor day to day. Outside work I compete on Kaggle and speak at Claude Community events. I hold a Data Science and Machine Learning certificate from the MIT Schwarzman College of Computing, and I have presented a paper at ICLR. 
 
 <p align="left">
   <a href="https://linkedin.com/in/stephane-njoki/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -12,9 +16,7 @@ I turn raw, messy datasets into visualizations, dashboards, and insights that he
   <a href="mailto:stephanenjokingugi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-
-I have 5 years of analyst experience across nonprofits, startups, and research teams, working with both technical and non-technical stakeholders. I also work on the analytics engineering side, building data pipelines from relational databases, CRMs, and APIs, and applying data governance.
-
+I am open to Data Analyst, applied data science, and analytics Engineering roles. 
 
 ### 🛠️ Tech Stack
 
@@ -28,10 +30,6 @@ I have 5 years of analyst experience across nonprofits, startups, and research t
 | **Geospatial** | ![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white) ![ArcGIS Pro](https://img.shields.io/badge/ArcGIS_Pro-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=for-the-badge&logo=postgresql&logoColor=white) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) |
 
-
-I use AI coding tools like Claude and Cursor day to day. Outside work I compete on Kaggle and speak at Claude Community events. I hold a Data Science and Machine Learning certificate from the MIT Schwarzman College of Computing, and I have presented a paper at ICLR. 
-
-I am open to Data Analyst, Research, and Analytics Engineering roles.
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kinjuriu&layout=compact&hide=html,css" alt="Top languages"/>
